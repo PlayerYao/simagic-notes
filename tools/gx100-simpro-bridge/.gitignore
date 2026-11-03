@@ -1,0 +1,9 @@
+/build/
+/zig-cache/
+/.zig-cache/
+*.pdb
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
